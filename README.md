@@ -1,4 +1,4 @@
-# fomo
+# FOMO Labs Inc.
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,34 +68,38 @@ fomo (FOMO Labs Inc.) is a social-first cryptocurrency trading platform availabl
 
 **Areas:** Company · Fintech · Cryptocurrency · Trading · Social Trading · Web3 · Blockchain · Mobile
 
-## fomo on APIs.io
+## FOMO Labs Inc. on APIs.io
 
-Everything profiled for fomo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fomo/](https://apis.io/providers/fomo/)** — or go straight to one of the APIs or properties below.
+Everything profiled for FOMO Labs Inc. is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fomo/](https://apis.io/providers/fomo/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fomo Domain Security](https://apis.io/security/fomo/fomo-domain-security/)
+- [FOMO Labs Inc. Domain Security](https://apis.io/security/fomo/fomo-domain-security/)
+- [FOMO Labs Inc. Vulnerability Disclosure](https://apis.io/security/fomo/fomo-vulnerability-disclosure/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://fomo.family)
+- [Documentation](https://help.fomo.family/)
+- [Getting started](https://help.fomo.family/en/collections/19289956-getting-started)
 - [Sign up](https://apps.apple.com/us/app/fomo-never-miss-out/id6741115427)
 - [Support](https://fomo.family/answers)
+- [Changelog](https://fomo.family/release-notes)
 - [Blog](https://fomo.family/blog)
 - [Terms of service](https://fomo.family/terms)
 - [Privacy policy](https://fomo.family/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 11.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 13.2** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -104,7 +108,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 34.2 |
+| Access clarity | 40.4 |
 
 **Agent readiness 0.0** — human-only
 
@@ -129,6 +133,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 13.0** — Securities & Market Data
 
@@ -138,7 +149,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for fomo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for FOMO Labs Inc.: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
